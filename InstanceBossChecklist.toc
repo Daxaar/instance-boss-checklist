@@ -1,0 +1,8 @@
+## Interface: 30300
+## Title: Instance Boss Checklist
+## Notes: Bosses observed in your current dungeon or raid run.
+## Version: 0.1.1
+## SavedVariablesPerCharacter: InstanceBossChecklistRun
+## OptionalDeps: DBM-Core
+Encounters.lua
+InstanceBossChecklist.lua
